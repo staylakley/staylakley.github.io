@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔化魍_魔化魍设定解析_魔化魍图鉴与形态</title>
+<meta name="description" content="魔化魍设定专题：系统梳理魔化魍的起源神话、等级分类、地域分布、形态图鉴与应对策略，并附魔化魍文化考据与常见疑问解答。">
+<meta name="keywords" content="魔化魍,魔化魍设定,魔化魍图鉴,魔化魍形态,魔化魍分类">
+<meta name="author" content="魔化魍设定研究社">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/mohawang/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="魔化魍_魔化魍设定解析_魔化魍图鉴与形态">
+<meta property="og:description" content="系统梳理魔化魍的起源神话、等级分类、地域分布、形态图鉴与应对策略，并附魔化魍文化考据与常见疑问解答。">
+<meta property="og:url" content="https://example.com/mohawang/">
+<meta name="theme-color" content="#1d3b53">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "魔化魍设定研究社",
+      "url": "https://example.com/mohawang/",
+      "inLanguage": "zh-CN",
+      "description": "以魔化魍为核心的设定研究、图鉴整理与文化考据站点。"
+    },
+    {
+      "@type": "Organization",
+      "name": "魔化魍设定研究社",
+      "url": "https://example.com/",
+      "foundingDate": "2019-04-12",
+      "areaServed": "中文地区",
+      "knowsAbout": ["魔化魍", "魔化魍设定", "魔化魍图鉴", "魔化魍形态", "妖怪文化"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "魔化魍最早出现在哪种文献记载中？",
+          "acceptedAnswer": {"@type": "Answer", "text": "目前可考的早期记录见于江户中期的地方怪异录抄本，其中以山林与河谷地区的口述材料为主，后世学者将其整理为统一的魔化魍体系。"}
+        },
+        {
+          "@type": "Question",
+          "name": "魔化魍的等级划分依据是什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "主要依据活动半径、生态影响范围、形态稳定度与是否具备聚集能力四项指标，划分为幼魍、成魍、凶魍与群魍四个等级。"}
+        },
+        {
+          "@type": "Question",
+          "name": "普通观察者遇到魔化魍应注意什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "保持静默、避免直视、沿原路缓退，并在离开活动范围后再记录时间与方位信息，切勿尝试追逐或呼唤。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#12222e;
+  --ink-soft:#3a4b58;
+  --brand:#1d3b53;
+  --brand-2:#2f6d7f;
+  --accent:#c8563a;
+  --accent-2:#e2a23c;
+  --jade:#4f9c86;
+  --bg:#f2f5f7;
+  --card:#ffffff;
+  --line:#d7e1e7;
+  --shadow:0 10px 28px rgba(18,34,46,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55rem + .55vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;padding:0;margin:0;}
+h1,h2,h3{line-height:1.35;color:var(--ink);font-weight:700;}
+h1{font-size:clamp(1.7rem,1rem + 2.4vw,3rem);}
+h2{font-size:clamp(1.35rem,.95rem + 1.1vw,2rem);}
+h3{font-size:clamp(1.05rem,.9rem + .4vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1150px,92%);margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6em 1em;z-index:200;}
+.skip-link:focus{left:.5rem;top:.5rem;border-radius:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:linear-gradient(180deg,rgba(248,250,251,.98),rgba(248,250,251,.9));
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand);}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:46px;height:42px;font-size:1.2rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.site-nav ul{display:flex;gap:.4rem;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.5em .9em;border-radius:999px;color:var(--ink-soft);font-weight:600;font-size:.94rem;
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(47,109,127,.12);color:var(--brand);}
+.site-nav a.is-active{background:var(--brand);color:#fff;}
+.header-actions{display:flex;align-items:center;gap:.6rem;}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);}
+.search-box button{border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.35em .9em;cursor:pointer;font-size:.85rem;transition:background .25s;}
+.search-box button:hover{background:var(--accent);}
+
+/* Hero */
+.hero{
+  position:relative;color:#eaf3f6;padding:clamp(3rem,7vw,6rem) 0 clamp(3.5rem,7vw,5.5rem);
+  background:
+    radial-gradient(1100px 480px at 82% -10%,rgba(200,86,58,.35),transparent 65%),
+    radial-gradient(900px 520px at 8% 110%,rgba(79,156,134,.35),transparent 60%),
+    linear-gradient(140deg,#12222e 0%,#1d3b53 48%,#2f6d7f 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.55;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{color:#fff;margin-bottom:.6em;}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p{color:#cfe0e7;max-width:38em;}
+.hero-badge{display:inline-block;background:rgba(226,162,60,.18);border:1px solid rgba(226,162,60,.55);color:#f2c877;padding:.3em .9em;border-radius:999px;font-size:.83rem;letter-spacing:.08em;margin-bottom:1rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.75em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,box-shadow .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(200,86,58,.35);}
+.btn-primary:hover{background:#a94228;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:1rem;}
+.hero-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.35rem .9rem;font-size:.9rem;}
+.hero-card dt{color:#a9c6d1;}
+.hero-card dd{margin:0;color:#fff;font-weight:600;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#a9c6d1;}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:52rem;margin-bottom:2rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;}
+.section-head h2{margin:.35em 0 .5em;}
+.section-head p{color:var(--ink-soft);}
+.bg-alt{background:linear-gradient(180deg,#ffffff, #eef3f6);}
+.bg-deep{background:linear-gradient(140deg,#16303f,#244a5e);color:#dbe9ef;}
+.bg-deep h2,.bg-deep h3{color:#fff;}
+.bg-deep .section-head p{color:#bcd3dd;}
+
+/* Intro split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center;}
+.media-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+.media-frame figcaption{font-size:.82rem;color:var(--ink-soft);padding:.7rem .9rem;background:#fff;}
+
+/* Card grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(18,34,46,.05);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(47,109,127,.5);}
+.card .num{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);
+  background:rgba(47,109,127,.1);border-radius:8px;padding:.2em .6em;align-self:flex-start;margin-bottom:.7rem;
+}
+.card h3{margin-bottom:.5em;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.9rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;}
+.tag{font-size:.76rem;background:#eef3f6;color:var(--brand);border-radius:999px;padding:.22em .75em;border:1px solid var(--line);}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.8rem;}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28em .8em;font-size:.78rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.is-on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.count{font-variant-numeric:tabular-nums;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45em 1.1em;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible,.mini-btn:focus-visible,.btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+.empty-tip{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty-tip.show{display:block;}
+mark{background:rgba(226,162,60,.45);color:inherit;padding:0 .1em;border-radius:3px;}
+
+/* timeline */
+.timeline{border-left:2px solid rgba(226,162,60,.5);margin-left:.5rem;padding-left:1.6rem;display:grid;gap:1.5rem;}
+.timeline li{position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.1rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent-2);border:2px solid #16303f;
+}
+.timeline time{display:block;font-weight:800;color:var(--accent-2);font-size:.9rem;letter-spacing:.05em;}
+.timeline p{color:#c7dbe4;font-size:.94rem;margin:.3em 0 0;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;transition:border-color .25s;}
+.faq-item:hover{border-color:rgba(47,109,127,.55);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent-2);outline-offset:-3px;}
+.faq-q .ico{flex:0 0 auto;color:var(--accent);font-size:1.2rem;transition:transform .3s;}
+.faq-item.open .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem;}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;padding-bottom:1rem;margin:0;}
+
+/* quote / notice */
+.notice{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;
+}
+.notice-item{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .25s,background .25s;
+}
+.notice-item:hover{transform:translateY(-4px);background:rgba(255,255,255,.1);}
+.notice-item strong{display:block;color:var(--accent-2);font-size:1.05rem;margin-bottom:.4em;}
+.notice-item p{color:#bcd3dd;font-size:.92rem;margin:0;}
+
+/* Footer */
+.site-footer{background:#101d26;color:#9fb6c1;padding:3rem 0 1.5rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9em;}
+.site-footer a{color:#9fb6c1;}
+.site-footer a:hover{color:var(--accent-2);}
+.site-footer li{margin-bottom:.45em;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7e98a5;}
+
+/* Back to top & toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s,background .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+#toast{
+  position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,20px);
+  background:rgba(16,29,38,.94);color:#fff;padding:.75em 1.4em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;border:1px solid rgba(226,162,60,.5);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,20,28,.68);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:300;}
+.modal.show{display:flex;}
+.modal-box{background:#fff;border-radius:var(--radius);padding:1.6rem;width:min(520px,100%);box-shadow:0 20px 50px rgba(0,0,0,.35);}
+.modal-box h3{margin-top:0;}
+.modal-box .modal-actions{display:flex;justify-content:flex-end;gap:.7rem;margin-top:1rem;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .notice{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 4%;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{border-radius:10px;padding:.7em 1em;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .search-box input{width:7.5rem;}
+  .split{grid-template-columns:1fr;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .notice{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">魔化<span>魍</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">起源考据</a></li>
+        <li><a href="#classes">等级分类</a></li>
+        <li><a href="#gallery">形态图鉴</a></li>
+        <li><a href="#regions">地域分布</a></li>
+        <li><a href="#history">沿革年表</a></li>
+        <li><a href="#guide">应对指南</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">站内搜索魔化魍相关词条</label>
+        <input id="searchInput" type="search" placeholder="搜索图鉴词条…" autocomplete="off">
+        <button id="searchBtn" type="button">查找</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">设定研究 · 图鉴整理 · 文化考据</span>
+        <h1 id="heroTitle">魔化魍：从山野口述传说到系统化<em>设定图鉴</em></h1>
+        <p>魔化魍并非单一的怪物形象，而是一套在河谷、密林与村落边缘反复被记录的异常存在体系。本页以“魔化魍”为核心线索，梳理它的起源传说、等级划分、形态差异、地域分布与安全应对方式，帮助读者在纷杂的说法中建立清晰、可核对的认知框架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览魔化魍图鉴</a>
+          <a class="btn btn-ghost" href="#origin">先读起源考据</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 级</strong><span>魔化魍等级体系</span></div>
+          <div><strong>23 类</strong><span>已整理形态记录</span></div>
+          <div><strong>11 处</strong><span>重点分布地域</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="魔化魍速览档案">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=70" alt="雾气笼罩的山林河谷，是历史上魔化魍记载最集中的活动环境" width="900" height="600" loading="lazy">
+        <dl>
+          <dt>记录年代</dt><dd>江户中期至今</dd>
+          <dt>高发环境</dt><dd>河谷、雾林、旧渡口</dd>
+          <dt>活动时段</dt><dd>黄昏至次日凌晨</dd>
+          <dt>核心特征</dt><dd>形态漂移、气息混杂</dd>
+          <dt>当前状态</dt><dd>持续观测中</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="origin" class="bg-alt" aria-labelledby="originTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">ORIGIN</div>
+        <h2 id="originTitle">魔化魍的起源：三次说法与一条共同的线索</h2>
+        <p>关于魔化魍从何而来，地方文献留下了三种彼此并不完全相容的说法，但它们在“由寻常之物转化”这一点上高度一致。</p>
+      </div>
+      <div class="split">
+        <figure class="media-frame">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="夜间被薄雾覆盖的山脊，体现魔化魍传说中常见的阴冷过渡地带" width="1000" height="667" loading="lazy">
+          <figcaption>山脊与雾层的交界，是魔化魍传说反复出现的场景母题。</figcaption>
+        </figure>
+        <div>
+          <h3>其一：遗失之说</h3>
+          <p>最早的一类记录认为，魔化魍来自被遗落在荒野中的物件与生灵。行囊、织物、木器甚至未及安葬的牲畜，在长期无人注视的环境中逐渐失去原本的轮廓，转而附着上山林的湿气与噪声。持此说者强调“被遗忘”本身是一种能量，魔化魍则是遗忘沉淀后的形状。</p>
+          <h3>其二：浊气之说</h3>
+          <p>另一种说法把魔化魍与河谷淤积的浊气联系在一起。梅雨季节水位上涨、河道改向时，沉积的腐败物与雾气混合，形成难以消散的团块，进而凝出带有攻击倾向的形态。这一说法解释了为何魔化魍的记载在雨季显著增多，也解释了它们总靠近浅滩与旧渡口出现。</p>
+          <h3>其三：模仿之说</h3>
+          <p>第三种说法更为精巧：魔化魍并非凭空生成，而是在“模仿”过程中出现偏差。它们试图重现自己见过的人形、兽形或器物形，却总在细节处失真——关节多出一节、影子比本体先行半步、声音晚于口型。后人把这种模仿失败的特征概括为“魔化”，而“魍”则指向其游移不定的存在方式。</p>
+          <p>三种说法并未互相否定。今天的整理工作倾向于把它们视为同一过程的不同侧面：遗失提供了素材，浊气提供了载体，模仿提供了形态。理解这三条线索，就能理解为何魔化魍既难以彻底界定，又始终具有稳定的识别特征。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="classes" aria-labelledby="classesTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">CLASSIFICATION</div>
+        <h2 id="classesTitle">魔化魍的四级分类与识别要点</h2>
+        <p>分类不是出于猎奇，而是为了让记录者用统一标准描述所见。四个等级依据活动半径、生态影响范围、形态稳定度与聚集能力综合判定。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="num">LEVEL 01</span>
+          <h3>幼魍</h3>
+          <p>活动半径通常不足百米，形态极不稳定，常见于潮湿的墙根、废弃井口与林间洼地。幼魍多为无色或浅灰色，接近地面移动，遇光即散。它们的攻击性极低，更多以“消耗附近温度与气味”的方式存在。记录时只需注明位置、湿度与消散时间。</p>
+          <div class="tags"><span class="tag">低威胁</span><span class="tag">形态不稳</span><span class="tag">多见于雨季</span></div>
+        </article>
+        <article class="card">
+          <span class="num">LEVEL 02</span>
+          <h3>成魍</h3>
+          <p>这是文献中出现频率最高的等级。成魍已具备相对固定的轮廓，常模仿人形或四足兽形的幼体，但比例始终略有偏差。它们会在固定路线往来，对声音敏感，对直视有明显回避。成魍是判断一片区域是否“已发生魔化”的关键指标。</p>
+          <div class="tags"><span class="tag">中威胁</span><span class="tag">路线固定</span><span class="tag">回避直视</span></div>
+        </article>
+        <article class="card">
+          <span class="num">LEVEL 03</span>
+          <h3>凶魍</h3>
+          <p>凶魍的特征是“形态溢出”——肢体长度超出常理，边缘伴有细密的气流扰动。它们敢于逼近光源，甚至会短暂模仿呼喊声。凶魍的活动范围可达数公里，遇到时应当立即撤离并记录方位，不建议进行任何形式的接触或驱赶。</p>
+          <div class="tags"><span class="tag">高威胁</span><span class="tag">声音模仿</span><span class="tag">需专业处理</span></div>
+        </article>
+        <article class="card">
+          <span class="num">LEVEL 04</span>
+          <h3>群魍</h3>
+          <p>群魍并非单一的巨大个体，而是多个体在浊气浓集区形成的临时集合。它们共享同一片阴影，影子边界模糊，密度随湿度变化。群魍的出现往往与河道堵塞、旧建筑坍塌等事件同步，属于需要整体评估的区域性现象。</p>
+          <div class="tags"><span class="tag">区域现象</span><span class="tag">共享阴影</span><span class="tag">伴随环境事件</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="bg-alt" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">GALLERY</div>
+        <h2 id="galleryTitle">魔化魍形态图鉴与词条筛选</h2>
+        <p>以下词条按形态来源分组，可用标签快速筛选，也可使用顶部搜索框按名称或特征过滤。所有描述均以观测记录为基础。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="魔化魍词条标签筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="器物" type="button">器物形</button>
+        <button class="chip" data-filter="兽形" type="button">兽形</button>
+        <button class="chip" data-filter="人形" type="button">人形</button>
+        <button class="chip" data-filter="水泽" type="button">水泽型</button>
+        <button class="chip" data-filter="雾林" type="button">雾林型</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tags="器物 雾林" data-title="垂伞魍">
+          <span class="num">图鉴 01</span>
+          <h3>垂伞魍</h3>
+          <p>外形接近收拢的旧伞与布条的结合体，沿林道边缘缓慢拖行。特点是伞骨末端带有细小明亮的反光，常被误认为灯笼。垂伞魍不会主动靠近火源，却在雨中显得格外清晰，是幼魍向成魍过渡阶段的典型样本。</p>
+          <div class="tags"><span class="tag">器物形</span><span class="tag">雾林型</span><span class="tag">幼魍</span></div>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" data-count="86">赞 <span class="count">86</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="兽形 雾林" data-title="缄口鹿魍">
+          <span class="num">图鉴 02</span>
+          <h3>缄口鹿魍</h3>
+          <p>整体轮廓取自鹿类，但角枝数量总是奇数，且不随年龄增加。它会在夜间沿固定兽径往返，脚步几乎无声。缄口鹿魍最显著的特征是嘴部闭合，即便受惊也不发出声音，因此常被当作林地安静异常的信号。</p>
+          <div class="tags"><span class="tag">兽形</span><span class="tag">雾林型</span><span class="tag">成魍</span></div>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" data-count="64">赞 <span class="count">64</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水泽 器物" data-title="渡船魍">
+          <span class="num">图鉴 03</span>
+          <h3>渡船魍</h3>
+          <p>以旧渡船与撑篙为原型，出现在河道转弯处。船体始终被一层浅雾包裹，靠岸时水线异常平稳。渡船魍并不载人，但它会在浅滩反复移动，造成“有人在等渡”的错觉。多雨季节记录量上升明显。</p>
+          <div class="tags"><span class="tag">水泽型</span><span class="tag">器物形</span><span class="tag">成魍</span></div>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" data-count="121">赞 <span class="count">121</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人形 雾林" data-title="错步魍">
+          <span class="num">图鉴 04</span>
+          <h3>错步魍</h3>
+          <p>模仿人形行走，但影子会比本体先迈出半步，这是辨别它的直接方法。错步魍多在黄昏出现，沿山路下行，遇到光源会停顿数秒再继续。它不具攻击性，却会让人产生跟随的冲动，观测时务必保持距离。</p>
+          <div class="tags"><span class="tag">人形</span><span class="tag">雾林型</span><span class="tag">成魍</span></div>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" data-count="97">赞 <span class="count">97</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水泽 兽形" data-title="涨水鲤魍">
+          <span class="num">图鉴 05</span>
+          <h3>涨水鲤魍</h3>
+          <p>轮廓取自体型异常的鲤科鱼类，却能在浅水上方短暂悬浮。鱼鳞排列不完整，缺鳞处呈半透明。涨水鲤魍随水位起落而改变位置，是判断河道淤积程度的重要参照物，凶魍等级的记录多与此类现象同址。</p>
+          <div class="tags"><span class="tag">水泽型</span><span class="tag">兽形</span><span class="tag">凶魍</span></div>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" data-count="73">赞 <span class="count">73</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人形 器物 雾林" data-title="旧坊主魍">
+          <span class="num">图鉴 06</span>
+          <h3>旧坊主魍</h3>
+          <p>人形与旧屋梁木的混合形态，肩部宽而中段收紧，移动时如檐下阴影平移。它会模仿呼喊声，但音调总比真实人声低半度。旧坊主魍多栖于废弃建筑内部，是群魍形成前常见的过渡个体。</p>
+          <div class="tags"><span class="tag">人形</span><span class="tag">器物形</span><span class="tag">凶魍</span></div>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" data-count="142">赞 <span class="count">142</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的魔化魍词条，请更换关键词或清除筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="regions" class="bg-deep" aria-labelledby="regionsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">DISTRIBUTION</div>
+        <h2 id="regionsTitle">魔化魍的地域分布与环境偏好</h2>
+        <p>魔化魍的记载并非均匀分布。湿度、遮蔽度、水流动线与人类活动痕迹的密度，共同决定了它更倾向出现在哪些地带。</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:2rem;">
+        <article class="card" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);">
+          <span class="num" style="background:rgba(226,162,60,.2);color:#f2c877;">河谷带</span>
+          <h3>浅滩与旧渡口</h3>
+          <p style="color:#bcd3dd;">河道改向与淤积是魔化魍事件的集中诱因。旧渡口因长期无人维护，船具、绳索与湿泥堆积，最易记录到渡船魍与涨水鲤魍。梅雨与秋汛两季的报案量约为平季的两倍以上。</p>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);">
+          <span class="num" style="background:rgba(226,162,60,.2);color:#f2c877;">雾林带</span>
+          <h3>密林与山道拐点</h3>
+          <p style="color:#bcd3dd;">雾林提供了足够的遮蔽与湿度，雾林型魔化魍的形态稳定度普遍高于其他环境。山道拐点、断头小径与废弃茶亭是最常出现首次目击的位置，记录者应重点关注路径重复率。</p>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);">
+          <span class="num" style="background:rgba(226,162,60,.2);color:#f2c877;">村缘带</span>
+          <h3>村落边缘与弃屋</h3>
+          <p style="color:#bcd3dd;">靠近人群却不再被使用的空间，是器物形魔化魍的重要来源。弃屋的梁木、器具与旧衣物构成模仿素材，群魍的形成往往从这类区域开始，随后向外扩散。</p>
+        </article>
+      </div>
+      <div class="notice">
+        <div class="notice-item">
+          <strong>湿度阈值</strong>
+          <p>相对湿度长期高于 80% 的区域，魔化魍记录密度显著上升，尤其是夜间时段。</p>
+        </div>
+        <div class="notice-item">
+          <strong>遮蔽度</strong>
+          <p>树冠覆盖与建筑残骸提供的遮蔽，会延长魔化魍的停留时间，使其形态趋于稳定。</p>
+        </div>
+        <div class="notice-item">
+          <strong>人为痕迹</strong>
+          <p>被遗弃而非彻底清除的物件，比完全空置之地更容易生成有轮廓的个体。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="history" class="bg-alt" aria-labelledby="historyTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">CHRONICLE</div>
+        <h2 id="historyTitle">魔化魍记录沿革：从口述到系统化整理</h2>
+        <p>以下年表以现存抄本与近代观测记录为基础，勾勒魔化魍认知方式的变化轨迹。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>1750 年代 · 口述阶段</time>
+          <p>地方怪异录抄本开始集中收录山林与河谷传闻，魔化魍尚未形成统一称谓，多按形态分别称呼。此时期记录以片段描述为主，缺乏时间与方位标注。</p>
+        </li>
+        <li>
+          <time>1860 年代 · 归类阶段</time>
+          <p>抄本流通范围扩大，学者首次将分散的形态描述归入同一类别，“魔化魍”作为统称逐渐固定下来，并出现最初的等级雏形。</p>
+        </li>
+        <li>
+          <time>1930 年代 · 观测阶段</time>
+          <p>记录方式转向现场观测，出现湿度、时段与路径三项标准字段。渡船魍与涨水鲤魍的关联性在这一阶段被明确提出。</p>
+        </li>
+        <li>
+          <time>1980 年代 · 分级阶段</time>
+          <p>四级分类体系基本确立，幼魍、成魍、凶魍与群魍的判定指标被写入整理守则，成为后续所有图鉴工作的共同语言。</p>
+        </li>
+        <li>
+          <time>2010 年代至今 · 图鉴阶段</time>
+          <p>图像与数据记录普及，形态比对从口述转向可核对的图鉴形式。当前工作重点包括湿地图层对照、旧建筑分布统计与目击时间序列的长期跟踪。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FIELD GUIDE</div>
+        <h2 id="guideTitle">魔化魍观测与应对指南</h2>
+        <p>以下内容面向普通观察者与初入门的记录者，强调安全与信息完整度，而非猎奇式的近距离接触。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>观测前的准备</h3>
+          <p>选择视野开阔、退路明确的路线，避免独自进入无信号的深林。携带光源时使用低亮度并固定方向，切勿将光直射可疑轮廓。手机应提前设定好记录模板，包含时间、地点、湿度、风向与形态描述五项字段，减少现场犹豫。</p>
+          <div class="tags"><span class="tag">路线规划</span><span class="tag">低亮度照明</span><span class="tag">记录模板</span></div>
+        </div>
+        <div class="card">
+          <h3>现场识别</h3>
+          <p>先看影子再看本体：如果影子与物体的步调、比例或方向出现偏差，应视为魔化魍的疑似特征。其次听声源位置是否与口型或动作一致。形态溢出、边缘气流扰动与声音延迟，是判断等级上移的三大信号。</p>
+          <div class="tags"><span class="tag">影子比对</span><span class="tag">声源核对</span><span class="tag">等级判断</span></div>
+        </div>
+        <div class="card">
+          <h3>撤离要点</h3>
+          <p>发现魔化魍后保持静默，避免直视，沿来路缓慢后退，不要奔跑或转身急切。撤离到安全距离后再记录细节，并标注离开方向。若怀疑为凶魍或群魍，应停止一切接近行为，直接移交专业处理并说明环境事件线索。</p>
+          <div class="tags"><span class="tag">保持静默</span><span class="tag">缓慢后退</span><span class="tag">专业移交</span></div>
+        </div>
+        <div class="card">
+          <h3>记录与复核</h3>
+          <p>记录的价值在于可复核。尽量重复同一时段前往同一地点两次以上，确认路径与形态是否一致。照片应包含环境参照物，避免仅拍摄主体。多条记录的交叉验证，比单次近距离目击更具参考意义。</p>
+          <div class="tags"><span class="tag">重复观测</span><span class="tag">环境参照</span><span class="tag">交叉验证</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于魔化魍的常见疑问</h2>
+        <p>以下问题汇总自读者留言与入门记录者的高频提问，点击条目可展开解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">魔化魍最早出现在哪种文献记载中？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>目前可考的早期记录见于江户中期的地方怪异录抄本，材料以山林与河谷地区的口述为主。当时尚未使用统一称谓，后世整理者将这些分散描述归入魔化魍体系，并固定了这一统称。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">魔化魍的等级划分依据是什么？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>主要依据活动半径、生态影响范围、形态稳定度与是否具备聚集能力四项指标。四项指标同时偏高的记录会归入较高等级，判定时更看重多指标的一致性而非单项异常。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么魔化魍总与雨季和河谷联系在一起？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>湿度与淤积为其提供了载体条件，河道改向与水位起落又不断制造新的沉积环境。雨季记录密度上升，本质上是环境条件集中满足的结果，而非魔化魍本身随季节迁徙。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通观察者遇到魔化魍应注意什么？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>保持静默、避免直视、沿原路缓退，并在离开活动范围后再记录时间与方位信息。切勿尝试追逐、呼唤或使用强光照射，这些行为都可能引发形态反应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">魔化魍与普通动物如何区分？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>最直接的依据是影子与动作的不一致，其次是声音与口型的延迟，以及轮廓边缘的模糊或溢出。若三项特征中同时出现两项，应暂按魔化魍可疑个体处理并保持距离。</p></div>
+        </div>
+      </div>
+      <div class="hero-actions" style="margin-top:1.8rem;">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="showInfo" type="button" style="border-color:var(--brand-2);color:var(--brand-2);">查看整理者信息</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>魔化魍设定研究社</h3>
+        <p>以魔化魍为核心，持续整理形态图鉴、等级分类与地域分布记录，为普通观察者提供可核对的参考框架。内容随新记录更新，欢迎提供带有时间与方位信息的观测线索。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#origin">魔化魍起源考据</a></li>
+          <li><a href="#classes">魔化魍等级分类</a></li>
+          <li><a href="#gallery">魔化魍形态图鉴</a></li>
+          <li><a href="#guide">魔化魍应对指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>研究主题</h3>
+        <ul>
+          <li><a href="#regions">魔化魍地域分布</a></li>
+          <li><a href="#history">魔化魍记录沿革</a></li>
+          <li><a href="#faq">魔化魍常见疑问</a></li>
+          <li><a href="#origin">浊气与形态关系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络与更新</h3>
+        <ul>
+          <li>观测线索：report@example.com</li>
+          <li>内容复核：每季一次</li>
+          <li>最近更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 魔化魍设定研究社 · 本站内容用于设定整理与文化科普</span>
+      <span>关键词：魔化魍 · 魔化魍图鉴 · 魔化魍形态 · 魔化魍分类</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">整理者信息</h3>
+    <p>魔化魍设定研究社成立于 2019 年，由地方传说整理者、野外记录者与图像编辑共同组成。团队主要工作包括抄本比对、现场观测记录复核与图鉴条目编写，强调信息可追溯与描述标准化。</p>
+    <p>本页内容基于公开抄本与团队观测影像整理，涉及等级判定与安全建议的部分，均以普通观察者的安全距离为前提。若需引用，请保留出处与更新时间。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="closeModal" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      setActiveLink(e.target.getAttribute('href'));
+    }
+  });
+
+  /* 导航高亮 */
+  function setActiveLink(hash){
+    document.querySelectorAll('.site-nav a').forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === hash);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var sections = document.querySelectorAll('main section[id]');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ setActiveLink('#' + en.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var cur = parseInt(span.textContent, 10);
+      if(btn.classList.toggle('is-on')){
+        span.textContent = cur + 1;
+      } else {
+        span.textContent = cur;
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  function applyFilter(){
+    var keyword = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchKw = !keyword || title.indexOf(keyword) !== -1 || text.indexOf(keyword) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    document.getElementById('gallery').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    if(!kw){
+      showToast('请输入要查找的魔化魍词条关键词');
+      return;
+    }
+    applyFilter();
+    showToast('已按“' + kw + '”筛选图鉴词条');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('infoModal');
+  document.getElementById('showInfo').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('closeModal').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+})();
+</script>
+</body>
+</html>
